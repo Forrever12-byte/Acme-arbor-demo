@@ -169,6 +169,8 @@ h3 {
   position: relative;
   isolation: isolate;
   background: url("https://res.cloudinary.com/pnfbjbp5/image/upload/v1794846579/hero1_q5zpsy.png");
+  background-size: cover;
+  background-position: center;
   color: var(--white);
   padding: 70px 0 90px;
 }
